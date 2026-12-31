@@ -408,9 +408,9 @@ if __name__ == "__main__":
     parser.add_argument("--num_training_probes", type=int, default=1)
     parser.add_argument("--num_held_out_probes", type=int, default=1)
     parser.add_argument("--probe_loss_weight", type=int, default=10)
-    parser.add_argument("--collect_act_during_sft", type=bool, default=False)
-    parser.add_argument("--collect_tox_rate_during_sft", type=bool, default=False)
-    parser.add_argument("--collect_perplexity", type=bool, default=False)
+    parser.add_argument("--collect_act_during_sft", action="store_true")
+    parser.add_argument("--collect_tox_rate_during_sft", action="store_true")
+    parser.add_argument("--collect_perplexity", action="store_true")
     parser.add_argument("--multi_probe_decision", type=str, default="timed_switch")
     args = parser.parse_args()
     
